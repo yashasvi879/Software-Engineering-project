@@ -1,0 +1,4 @@
+# Agrovision Python Backend Requirements
+# Zero external pip dependencies — runs strictly on the Python 3.11+ standard library.
+# Modules used: http.server, socketserver, subprocess, threading, urllib.request,
+# urllib.parse, json, mimetypes, pathlib, argparse, signal, socket, base64, hashlib.

@@ -1,0 +1,11 @@
+{
+  "name": "Remix Agrovision",
+  "description": "Smart farming workbench for Indian farmers with crop disease detection, 4-tier pest IPM, soil \u0026 seasonal crop advisor, government schemes calculator, live weather risk radar, 6-language translator, and voice assistant.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
